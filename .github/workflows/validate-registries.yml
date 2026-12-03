@@ -13,7 +13,7 @@ on:
 
 jobs:
   validate:
-    runs-on: ${{ github.repository == 'foxion37/shadcn-ui' && github.ref == 'refs/heads/main' && contains(fromJSON('["push","workflow_dispatch","schedule"]'), github.event_name) && 'mac-mini-linux-arm64' || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     name: pnpm validate:registries
     permissions:
       contents: read
